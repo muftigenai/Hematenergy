@@ -3,7 +3,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Lightbulb, Sun, Cpu, Icon as LucideIcon } from "lucide-react";
 
-const icons: { [key: string]: LucideIcon } = {
+const icons: { [key: string]: typeof LucideIcon } = {
   Lightbulb,
   Sun,
   Cpu,
